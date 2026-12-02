@@ -1,0 +1,20 @@
+SOFIA ROSSI
+UX Designer
+sofia.rossi@example.com | Milan, Italy
+
+SUMMARY
+UX designer with 6 years of experience in user research and interaction design.
+
+EXPERIENCE
+Lead UX Designer, Moda Digitale (2021 - Present)
+- Redesigned checkout flow, lifting conversion by 18%.
+- Ran usability studies and maintained the Figma component library.
+
+UX Designer, Studio Verde (2018 - 2021)
+- Designed mobile banking app used by 1M+ customers.
+
+SKILLS
+Figma, Sketch, User research, Prototyping, Usability testing, HTML, CSS, Accessibility (WCAG)
+
+EDUCATION
+M.A. Interaction Design, Politecnico di Milano (2018)

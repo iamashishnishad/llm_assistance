@@ -1,0 +1,20 @@
+RAHUL VERMA
+Java Developer
+rahul.verma@example.com | Noida, India
+
+SUMMARY
+Java developer with 4 years of experience in Spring Boot microservices for banking.
+
+EXPERIENCE
+Java Developer, TrustBank Tech (2021 - Present)
+- Built payment microservices with Spring Boot and Hibernate.
+- Wrote JUnit and Mockito tests, raising coverage to 85%.
+
+Associate Engineer, InfoServe (2020 - 2021)
+- Maintained legacy J2EE applications and Oracle stored procedures.
+
+SKILLS
+Java, Spring Boot, Hibernate, Oracle, MySQL, Maven, JUnit, REST APIs, Microservices
+
+EDUCATION
+B.Tech Information Technology, AKTU (2020)

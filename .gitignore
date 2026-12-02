@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+output/
+# The parent repo ignores *.pdf; the sample resumes here are fictional and part of the submission.
+!resumes/*.pdf
